@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Maps Ultimate Reality",
+    "slug": "maps-ultimate-reality",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a73e8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mapsultimatereality.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Maps Ultimate Reality needs access to your location to show your position on the map and provide navigation.",
+        "NSLocationAlwaysUsageDescription": "Maps Ultimate Reality needs access to your location to provide turn-by-turn navigation even when the app is in the background.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Maps Ultimate Reality needs access to your location to provide navigation and location-based features.",
+        "NSCameraUsageDescription": "Maps Ultimate Reality uses the camera for AR navigation features.",
+        "NSPhotoLibraryUsageDescription": "Maps Ultimate Reality needs access to your photos to save map screenshots.",
+        "NSMicrophoneUsageDescription": "Maps Ultimate Reality may use the microphone for voice commands."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a73e8"
+      },
+      "package": "com.mapsultimatereality.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA",
+        "FOREGROUND_SERVICE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Maps Ultimate Reality to use your location for navigation and location-based features."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Maps Ultimate Reality to use the camera for AR navigation features."
+        }
+      ]
+    ]
+  }
+}
